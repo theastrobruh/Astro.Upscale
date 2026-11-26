@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080B10" />
+      <stop offset="100%" stop-color="#0D1F36" />
+    </linearGradient>
+    <linearGradient id="teal" x1="128" y1="128" x2="384" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5EEAD4" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="28" y="28" width="456" height="456" rx="92" stroke="#1E3A5F" stroke-opacity="0.45" stroke-width="6" />
+  <!-- Expanding 4K framing corners -->
+  <path d="M108 184V132C108 118.745 118.745 108 132 108H184" stroke="url(#teal)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M328 108H380C393.255 108 404 118.745 404 132V184" stroke="url(#teal)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M404 328V380C404 393.255 393.255 404 380 404H328" stroke="url(#teal)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M184 404H132C118.745 404 108 393.255 108 380V328" stroke="url(#teal)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Low-res base tile + diagonal super-res arrow -->
+  <rect x="164" y="264" width="84" height="84" rx="18" fill="#2DD4BF" fill-opacity="0.32" stroke="#5EEAD4" stroke-width="12" />
+  <path d="M254 258L340 172" stroke="#5EEAD4" stroke-width="26" stroke-linecap="round" />
+  <path d="M266 172H340V246" stroke="#5EEAD4" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
