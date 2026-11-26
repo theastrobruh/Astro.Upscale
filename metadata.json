@@ -1,6 +1,0 @@
-{
-  "name": "VelaScale",
-  "description": "Standalone offline-ready 4K RAW and photo upscaler with hardware-accelerated detail recovery, denoising, batch processing, and export presets.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
